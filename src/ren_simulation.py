@@ -800,7 +800,7 @@ class RenSimulation:
         EC_dict['type_unit'] = type_unit
         # numpy.savez(sorted_path + 'simulation_spike_connectivity_%d_%s.npz' %(chip_id, experiment_name), **spk_conn_dict)
         
-        #numpy.savez('%sec_data_%s.npz' %(save_path, name), **EC_dict)
+        numpy.savez('%sec_data_%s.npz' %(save_path, name), **EC_dict)
         #  intra cellular
         if not only_ec:
             if ic_rec == 'VC':
