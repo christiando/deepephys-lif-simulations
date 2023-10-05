@@ -1,0 +1,26 @@
+{
+  "@renku_data_type": "BTrees.OOBTree.OOBucket",
+  "@renku_data_value": {
+    "@renku_data_type": "builtins.tuple",
+    "@renku_data_value": [
+      {
+        "@renku_data_type": "builtins.tuple",
+        "@renku_data_value": [
+          "downstream",
+          {
+            "@renku_data_type": "BTrees.OOBTree.OOBucket",
+            "@renku_oid": "de0042c1d1a34e5da8df72a917d171299e874dbd624243bb98b3e72d28f7fb8b",
+            "@renku_reference": true
+          },
+          "upstream",
+          {
+            "@renku_data_type": "BTrees.OOBTree.OOBucket",
+            "@renku_oid": "2906cb35ff544e85b0ffd9d948fc4ad98e4c584de0d349a6b663be60aab1d27a",
+            "@renku_reference": true
+          }
+        ]
+      }
+    ]
+  },
+  "@renku_oid": "9b44d1b8a2414160aab5df7e08fa0e67fe6d0a817ec1467db2c5b1da6efc7d14"
+}

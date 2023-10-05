@@ -1,0 +1,38 @@
+{
+  "@renku_data_type": "renku.domain_model.project.Project",
+  "@renku_oid": "project",
+  "agent_version": "2.6.2",
+  "annotations": [],
+  "creator": {
+    "@renku_data_type": "renku.domain_model.provenance.agent.Person",
+    "@renku_data_value": {
+      "affiliation": null,
+      "alternate_name": null,
+      "email": "christian.donner@bccn-berlin.de",
+      "id": "mailto:christian.donner@bccn-berlin.de",
+      "name": "Christian Donner"
+    }
+  },
+  "date_created": {
+    "@renku_data_type": "datetime.datetime",
+    "@renku_data_value": "2023-10-05T14:51:30.877937+00:00"
+  },
+  "description": "",
+  "id": "/projects/christian.donner/deepephys-lif-simulations",
+  "keywords": [],
+  "minimum_renku_version": "2.4.0",
+  "name": "DeepEphys LIF Simulations",
+  "template_metadata": {
+    "@renku_data_type": "renku.domain_model.project.ProjectTemplateMetadata",
+    "@renku_data_value": {
+      "immutable_template_files": [],
+      "metadata": "{\"__template_source__\": \"https://github.com/SwissDataScienceCenter/renku-project-template\", \"__template_ref__\": \"0.7.0\", \"__template_id__\": \"python-minimal\", \"__namespace__\": \"christian.donner\", \"__repository__\": \"https://gitlab.renkulab.io\", \"__sanitized_project_name__\": \"deepephys-lif-simulations\", \"__project_slug__\": \"christian.donner/deepephys-lif-simulations\", \"__project_description__\": \"\", \"__renku_version__\": \"2.6.2\", \"name\": \"DeepEphys LIF Simulations\", \"__name__\": \"DeepEphys LIF Simulations\", \"__template_version__\": \"75b281eefe3b1b34c064363db2c46ecfa70d2ea4\", \"__automated_update__\": true}",
+      "ssh_supported": true,
+      "template_id": "python-minimal",
+      "template_ref": "0.7.0",
+      "template_source": "https://github.com/SwissDataScienceCenter/renku-project-template",
+      "template_version": "75b281eefe3b1b34c064363db2c46ecfa70d2ea4"
+    }
+  },
+  "version": 10
+}
