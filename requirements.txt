@@ -2,4 +2,4 @@ numpy
 scipy
 pandas
 matplotlib
-brian2==2.3.0.2
+brian2
