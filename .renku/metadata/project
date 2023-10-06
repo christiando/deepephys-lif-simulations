@@ -17,7 +17,7 @@
     "@renku_data_type": "datetime.datetime",
     "@renku_data_value": "2023-10-05T14:51:30.877937+00:00"
   },
-  "description": "",
+  "description": "Code for simulating LIF network",
   "id": "/projects/christian.donner/deepephys-lif-simulations",
   "keywords": [],
   "minimum_renku_version": "2.4.0",
