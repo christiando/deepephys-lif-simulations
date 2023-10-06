@@ -810,7 +810,6 @@ class RenSimulation:
                 #numpy.savez('%sic_data_%s_vc.npz' %(save_path, name), **IC_dict)     
             else:
                 IC_dict = {}
-                print(M_Ev.t.shape, M_Ev.v.shape)
                 IC_dict['E_v'] = numpy.array(M_Ev.v[:,numpy.where(numpy.array(M_Ev.t) < 600)[0]])
                 IC_dict['t'] = numpy.array(M_Ev.t[numpy.where(numpy.array(M_Ev.t) < 600)[0]])
                 IC_dict['I_v'] = numpy.array(M_Iv.v[:,numpy.where(numpy.array(M_Ev.t) < 600)[0]])
