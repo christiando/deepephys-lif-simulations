@@ -1,3 +1,4 @@
+# python scripts/run_ren_simulation.py 2602 cell7VC long_small_syns 3600 .42 .08 .05 .5 0
 import sys
 sys.path.append('src/')
 import numpy
