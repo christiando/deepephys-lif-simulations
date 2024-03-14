@@ -443,7 +443,6 @@ class BrunelWangSimulation:
                 #numpy.savez('%sic_data_%s_vc.npz' %(save_path, name), **IC_dict)     
             else:
                 IC_dict = {}
-                print(M_Ev.t.shape, M_Ev.v.shape)
                 IC_dict['E_v'] = numpy.array(M_Ev.v[:,numpy.where(numpy.array(M_Ev.t) < 600)[0]])
                 IC_dict['t'] = numpy.array(M_Ev.t[numpy.where(numpy.array(M_Ev.t) < 600)[0]])
                 IC_dict['I_v'] = numpy.array(M_Iv.v[:,numpy.where(numpy.array(M_Ev.t) < 600)[0]])
@@ -743,7 +742,6 @@ class RenSimulation:
         if ic_rec == 'VC':
             # E -> IC
             S_ICE = b2.Synapses(G_E, G_IC, model='w : ampere', on_pre='s += w', dt=dt)
-            print(conn_dict['ICE'][0], conn_dict['ICE'][1])
             S_ICE.connect(i=conn_dict['ICE'][0],j=conn_dict['ICE'][1])
             S_ICE.w = weight_dict['ICE']
             S_ICE.delay = delay_dict['ICE']
@@ -1110,7 +1108,6 @@ class RenSimulationNoAdaptation:
         if ic_rec == 'VC':
             # E -> IC
             S_ICE = b2.Synapses(G_E, G_IC, model='w : ampere', on_pre='s += w', dt=dt)
-            print(conn_dict['ICE'][0], conn_dict['ICE'][1])
             S_ICE.connect(i=conn_dict['ICE'][0],j=conn_dict['ICE'][1])
             S_ICE.w = weight_dict['ICE']
             S_ICE.delay = delay_dict['ICE']
