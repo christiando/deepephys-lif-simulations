@@ -1,6 +1,6 @@
 # DeepEphys LIF Simulations
 
-This repo provides [BRIAN2](https://github.com/brian-team/brian2) code for simulating leaky integrate-and-fire (LIF) networks. They were used to train and test algorithms in the [sPycon-toolbox](https://github.com/christiando/spycon). For examples, how to use the toolbox, check `notebooks/ExampleNotebook.ipynb`.
+This repo provides [BRIAN2](https://github.com/brian-team/brian2) code for simulating leaky integrate-and-fire (LIF) networks from (Ren et al., 2020). They were used to train and test algorithms in the [sPycon-toolbox](https://github.com/christiando/spycon). For examples, how to use the toolbox, check `notebooks/ExampleNotebook.ipynb`.
 
 Before you run the notebook, make sure you pulled the input data (`git lfs pull`).
 
